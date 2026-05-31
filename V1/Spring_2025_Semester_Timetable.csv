@@ -1,0 +1,53 @@
+Day,Time Slot,Teacher Name,Course Name,Section,Room
+Monday,8:30-10:30 AM,Mr. Prem Sagar,Digital Logic Design Lab,BS-CS-2A,DLD Lab (MPES)
+Monday,10:30-11:30 AM,Mr. Sulaman Ahmad Naz,Object Oriented Programming,BS-CS-2A,M-CS
+Monday,11:30 AM-12:30 PM,Mr. Muhammad Waqas Pasha,Discrete Structures,BS-CS-2A,M-CS
+Monday,12:30-1:30 PM,Mr. Syed Iqbal Hussain,Basic Mathematics - 2,BS-CS-2A,T-CS
+Tuesday,8:30-10:30 AM,Mr. Samad Tunio,Ideology & Constitution of Pakistan,BS-CS-2A,T-CS
+Tuesday,10:30-11:30 AM,Mr. Sulaman Ahmad Naz,Object Oriented Programming,BS-CS-2A,M-CS
+Tuesday,11:30 AM-12:30 PM,Mr. Saifuljan Adnan,Digital Logic Design,BS-CS-2A,GA
+Tuesday,12:30-1:30 PM,Mr. Muhammad Waqas Pasha,Discrete Structures,BS-CS-2A,M-CS
+Wednesday,8:30-10:30 AM,Ms. Aqsa Nadir,Object Oriented Programming Lab,BS-CS-2A,CL05-CS
+Wednesday,12:30-1:30 PM,Mr. Syed Iqbal Hussain,Basic Mathematics - 2,BS-CS-2A,M-CS
+Thursday,8:30-10:30 AM,Mr. Sulaman Ahmad Naz,Object Oriented Programming,BS-CS-2A,GA
+Thursday,10:30-11:30 AM,Mr. Saifuljan Adnan,Digital Logic Design,BS-CS-2A,MICS
+Thursday,11:30 AM-1:30 PM,Mr. Muhammad Waqas Pasha,Discrete Structures,BS-CS-2A,M-CS
+Friday,8:30-10:30 AM,Mr. Kamran Mehboob,Intro. to Management (Univ Elective),BS-CS-2A,Online 3
+Friday,11:30 AM-1:30 PM,Ms. Ambreen Akhtar,Social Psychology (Univ Elective),BS-CS-2A,Online 4
+Monday,8:30-9:30 AM,Mr. Sulaman Ahmad Naz,Object Oriented Programming,BS-CS-2B,M-OS
+Monday,9:30-10:30 AM,Mr. Muhammad Waqas Pasha,Discrete Structures,BS-CS-2B,M-CS
+Monday,10:30-11:30 AM,Ms. Ishmal Shahid,Digital Logic Design Lab,BS-CS-2B,DLD Lab (MPES)
+Monday,12:30-1:30 PM,Mr. Syed Iqbal Hussain,Basic Mathematics - 2,BS-CS-2B,T-CS
+Tuesday,8:30-10:30 AM,Ms. Shazia Siddiqui,Intro. to Management (Univ Elective),BS-CS-2B,M-CS
+Tuesday,12:30-1:30 PM,Mr. Syed Iqbal Hussain,Basic Mathematics - 2,BS-CS-2B,M-CS
+Wednesday,8:30-9:30 AM,Mr. Sulaman Ahmad Naz,Object Oriented Programming,BS-CS-2B,M-CS
+Wednesday,9:30-11:30 AM,Mr. Saifullah Adnan,Digital Logic Design,BS-CS-2B,M-CS
+Wednesday,11:30 AM-12:30 PM,Mr. Muhammad Waqas Pasha,Discrete Structures,BS-CS-2B,R-SE
+Wednesday,12:30-1:30 PM,Ms. Shazia Siddiqui,Intro. to Management (Univ Elective),BS-CS-2B,R-SE
+Thursday,8:30-10:30 AM,Ms. Tanzeela,Ideology & Constitution of Pakistan,BS-CS-2B,T-CS
+Thursday,12:30-1:30 PM,Ms. Aqsa Nadir,Object Oriented Programming Lab,BS-CS-2B,CL05-CS
+Friday,10:30-12:30 PM,Ms. Noor Ain,Social Psychology (Univ Elective),BS-CS-2B,Online 4
+Friday,12:30-1:30 PM,Ms. Noor Ain,Social Psychology (Univ Elective),BS-CS-2B,Online 4
+Monday,8:30-9:30 AM,Mr. Mohsin Raza khan,Operating Systems,BS-CS-4A,P-SE
+Monday,9:30-10:30 AM,Mr. Muhammad Salman,Software Engineering,BS-CS-4A,S-CS
+Monday,11:30 AM-1:30 PM,Mr. Afzaal Hussain,Database Systems,BS-CS-4A,S-CS
+Tuesday,8:30-10:30 AM,Mr. Aijaz Ali,Operating Systems Lab,BS-CS-4A,CL04CS
+Tuesday,10:30-11:30 AM,Mr. Syed Iqbal Hussain,Multivariate Calculus,BS-CS-4A,S-CS
+Tuesday,11:30 AM-1:30 PM,Mr. Saeed Ahmed,Computer Organization & Assembly Language,BS-CS-4A,S-CS
+Wednesday,9:30-10:30 AM,Mr. Muhammad Salman,Software Engineering,BS-CS-4A,S-CS
+Wednesday,11:30 AM-1:30 PM,Mr. Aijaz Ali,Database Systems Lab,BS-CS-4A,CL05-CS
+Thursday,8:30-9:30 AM,Mr. Mohsin Raza khan,Operating Systems,BS-CS-4A,S-CS
+Thursday,9:30-10:30 AM,Mr. Afzaal Hussain,Database Systems,BS-CS-4A,S-CS
+Thursday,10:30-11:30 AM,Mr. Syed Iqbal Hussain,Multivariate Calculus,BS-CS-4A,S-CS
+Thursday,11:30 AM-1:30 PM,Ms. Samia Nasir,Computer Organization & Assembly Language Lab,BS-CS-4A,CL04-CS
+Monday,8:30-9:30 AM,Mr. Saad Akbar,Discrete Structures,BS-AI-2,G-AI
+Monday,9:30-11:30 AM,Dr. Shahid Munir Shah,Object Oriented Programming,BS-AI-2,CL07-CS
+Monday,12:30-1:30 PM,Mr. Syed Iqbal Hussain,Basic Mathematics - 2,BS-AI-2,T-CS
+Tuesday,9:30-11:30 AM,Ms. Aqsa Nadir,Object Oriented Programming Lab,BS-AI-2,CL07-CS
+Tuesday,11:30 AM-12:30 PM,Mr. Saad Akbar,Discrete Structures,BS-AI-2,G-AI
+Tuesday,12:30-1:30 PM,Mr. Syed Iqbal Hussain,Basic Mathematics - 2,BS-AI-2,M-CS
+Wednesday,8:30-10:30 AM,Ms. Ishmal Shahid,Digital Logic Design Lab,BS-AI-2,DLD Lab (MPES)
+Wednesday,10:30-12:30 PM,Mr. Saifullah Adnan,Digital Logic Design,BS-AI-2,G-AI
+Thursday,11:30 AM-1:30 PM,Ms. Tanzeela,Ideology & Constitution of Pakistan,BS-AI-2,E-AI
+Friday,8:30-10:30 AM,Ms. Ambreen Akhtar,Social Psychology (Univ Elective),BS-AI-2,Online 4
+Friday,11:30 AM-1:30 PM,Mr. Kamran Mehboob,Intro. to Management (Univ Elective),BS-AI-2,Online 3
