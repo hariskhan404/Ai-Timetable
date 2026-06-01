@@ -1,146 +1,205 @@
 import sqlite3
 import random
 
-DB_NAME = "timetable.db"
+from fitness import calculate_fitness
 
+population = []
 
-def create_random_schedule():
+POPULATION_SIZE = 10
 
-    conn = sqlite3.connect(DB_NAME)
-    cursor = conn.cursor()
+# ==========================
+# LUNCH BREAK SLOTS
+# ==========================
 
-    cursor.execute("DELETE FROM schedules")
+LUNCH_SLOTS = [
 
-    cursor.execute("""
-    SELECT semester, section, course_id
-    FROM semester_courses
-    """)
+    "S006",
+    "S015",
+    "S024",
+    "S033"
 
-    semester_courses = cursor.fetchall()
+]
 
-    cursor.execute("""
-    SELECT slot_id
-    FROM timeslots
-    """)
+# ==========================
+# CONNECT DATABASE
+# ==========================
 
-    all_slots = [x[0] for x in cursor.fetchall()]
+conn = sqlite3.connect(
+    "timetable.db"
+)
 
-    teacher_slot_usage = set()
-    room_slot_usage = set()
-    section_slot_usage = set()
+cursor = conn.cursor()
 
-    total_inserted = 0
+# ==========================
+# LOAD ALL ROOMS
+# ==========================
 
-    for semester, section, course_id in semester_courses:
+cursor.execute("""
+
+SELECT room_id
+
+FROM rooms
+
+""")
+
+all_rooms = [
+
+    row[0]
+
+    for row in cursor.fetchall()
+
+]
+
+# ==========================
+# LOAD ALL TIMESLOTS
+# ==========================
+
+cursor.execute("""
+
+SELECT slot_id
+
+FROM timeslots
+
+""")
+
+all_slots = [
+
+    row[0]
+
+    for row in cursor.fetchall()
+
+]
+
+# ==========================
+# REMOVE LUNCH SLOTS
+# ==========================
+
+available_slots = [
+
+    slot
+
+    for slot in all_slots
+
+    if slot not in LUNCH_SLOTS
+
+]
+
+# ==========================
+# LOAD SEMESTER COURSES
+# ==========================
+
+cursor.execute("""
+
+SELECT
+
+    semester,
+    section,
+    course_id
+
+FROM semester_courses
+
+""")
+
+courses = cursor.fetchall()
+
+# ==========================
+# CREATE POPULATION
+# ==========================
+
+for solution_id in range(
+    POPULATION_SIZE
+):
+
+    chromosome = []
+
+    for semester, section, course_id in courses:
+
+        # ======================
+        # VALID TEACHERS
+        # ======================
 
         cursor.execute("""
+
         SELECT teacher_id
+
         FROM teacher_courses
-        WHERE course_id=?
-        """, (course_id,))
 
-        teacher_list = [x[0] for x in cursor.fetchall()]
+        WHERE course_id = ?
 
-        if not teacher_list:
+        """,
+
+        (course_id,))
+
+        teachers = [
+
+            row[0]
+
+            for row in cursor.fetchall()
+
+        ]
+
+        if not teachers:
             continue
 
-        cursor.execute("""
-        SELECT course_type
-        FROM courses
-        WHERE course_id=?
-        """, (course_id,))
+        # ======================
+        # RANDOM ASSIGNMENTS
+        # ======================
 
-        course_type = cursor.fetchone()[0]
+        teacher_id = random.choice(
+            teachers
+        )
 
-        cursor.execute("""
-        SELECT student_count
-        FROM sections
-        WHERE semester=?
-        AND section=?
-        """, (semester, section))
+        room_id = random.choice(
+            all_rooms
+        )
 
-        student_count = cursor.fetchone()[0]
+        slot_id = random.choice(
+            available_slots
+        )
 
-        if course_type.lower() == "lab":
+        chromosome.append(
 
-            cursor.execute("""
-            SELECT room_id
-            FROM rooms
-            WHERE room_type='Lab'
-            """)
-        else:
-
-            cursor.execute("""
-            SELECT room_id
-            FROM rooms
-            WHERE room_type='Classroom'
-            """)
-
-        room_list = [x[0] for x in cursor.fetchall()]
-
-        if not room_list:
-            continue
-
-        random.shuffle(all_slots)
-
-        scheduled = False
-
-        for slot_id in all_slots:
-
-            teacher_id = random.choice(teacher_list)
-            room_id = random.choice(room_list)
-
-            teacher_key = (teacher_id, slot_id)
-            room_key = (room_id, slot_id)
-            section_key = (semester, section, slot_id)
-
-            if teacher_key in teacher_slot_usage:
-                continue
-
-            if room_key in room_slot_usage:
-                continue
-
-            if section_key in section_slot_usage:
-                continue
-
-            teacher_slot_usage.add(teacher_key)
-            room_slot_usage.add(room_key)
-            section_slot_usage.add(section_key)
-
-            cursor.execute("""
-            INSERT INTO schedules(
-                semester,
-                section,
-                course_id,
-                teacher_id,
-                room_id,
-                slot_id
-            )
-            VALUES (?, ?, ?, ?, ?, ?)
-            """,
             (
+
                 semester,
                 section,
                 course_id,
+
                 teacher_id,
                 room_id,
                 slot_id
-            ))
 
-            total_inserted += 1
-            scheduled = True
+            )
 
-            break
+        )
 
-    conn.commit()
-    conn.close()
+    # ======================
+    # FITNESS
+    # ======================
 
-    return total_inserted
+    fitness = calculate_fitness(
+        chromosome
+    )
 
+    print(
 
-if __name__ == "__main__":
+        f"Solution {solution_id+1} "
+        f"=> Fitness = {fitness}"
 
-    classes = create_random_schedule()
+    )
 
-    print("\nPopulation Member Created")
-    print("Classes Scheduled:", classes)
+    population.append(
+        chromosome
+    )
+
+# ==========================
+# CLOSE DB
+# ==========================
+
+conn.close()
+
+print("\nPopulation Created")
+print(
+    "Population Size:",
+    len(population)
+)

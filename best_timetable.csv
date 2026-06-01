@@ -1,0 +1,129 @@
+Semester,Section,Course,Teacher,Room,Day,Start Time,End Time
+1,A,Programming Fundamentals,Ma'am Nimra Ali,Lab 2,Thursday,08:30:00,09:20:00
+1,A,Programming Fundamentals Lab,Dr Ahmed Ali,Room Q,Tuesday,01:30:00,02:20:00
+1,A,Calculus-I,Sir Fahad Malik,Room I,Wednesday,11:50:00,12:40:00
+1,A,Applied Physics,Dr Naveed Shah,Lab 1,Monday,01:30:00,02:20:00
+1,A,English Composition,Ma'am Rabia Tariq,Room L,Thursday,03:10:00,04:00:00
+1,A,Introduction to ICT,Sir Kamran Ali,Room F,Monday,02:20:00,03:10:00
+1,A,ICT Lab,Sir Kamran Ali,Room H,Tuesday,03:10:00,04:00:00
+1,A,Pakistan Studies,Ma'am Rabia Tariq,Room P,Wednesday,11:00:00,11:50:00
+1,B,Programming Fundamentals,Dr Ahmed Ali,Room R,Thursday,03:10:00,04:00:00
+1,B,Programming Fundamentals Lab,Ma'am Nimra Ali,Room G,Tuesday,09:20:00,10:10:00
+1,B,Calculus-I,Sir Asad Malik,Room V,Monday,10:10:00,11:00:00
+1,B,Applied Physics,Dr Naveed Shah,Room U,Thursday,11:00:00,11:50:00
+1,B,English Composition,Ma'am Rabia Tariq,Room D,Tuesday,10:10:00,11:00:00
+1,B,Introduction to ICT,Dr Farrukh Noor,Room D,Wednesday,09:20:00,10:10:00
+1,B,ICT Lab,Dr Farrukh Noor,Lab 5,Wednesday,01:30:00,02:20:00
+1,B,Pakistan Studies,Sir Usman Ghani,Room Q,Tuesday,11:00:00,11:50:00
+2,A,Object Oriented Programming,Dr Ahmed Ali,Room W,Monday,03:10:00,04:00:00
+2,A,Object Oriented Programming Lab,Ma'am Nimra Ali,Room M,Wednesday,08:30:00,09:20:00
+2,A,Discrete Structures,Sir Asad Malik,Room H,Tuesday,11:00:00,11:50:00
+2,A,Digital Logic Design,Sir Bilal Raza,Room S,Wednesday,01:30:00,02:20:00
+2,A,Digital Logic Design Lab,Sir Bilal Raza,AI Lab,Tuesday,03:10:00,04:00:00
+2,A,Technical Writing,Sir Usman Ghani,Room H,Thursday,08:30:00,09:20:00
+2,A,Islamic Studies,Ma'am Rabia Tariq,Room U,Wednesday,10:10:00,11:00:00
+2,A,Database Systems,Sir Rehan Ali,Room J,Monday,02:20:00,03:10:00
+2,B,Object Oriented Programming,Ma'am Hira Khan,Room S,Monday,08:30:00,09:20:00
+2,B,Object Oriented Programming Lab,Ma'am Komal Tariq,Room I,Wednesday,11:00:00,11:50:00
+2,B,Discrete Structures,Sir Asad Malik,Room S,Thursday,11:50:00,12:40:00
+2,B,Digital Logic Design,Sir Bilal Raza,Lab 6,Tuesday,08:30:00,09:20:00
+2,B,Digital Logic Design Lab,Sir Bilal Raza,Lab 4,Monday,11:50:00,12:40:00
+2,B,Technical Writing,Sir Usman Ghani,Room P,Monday,02:20:00,03:10:00
+2,B,Islamic Studies,Ma'am Rabia Tariq,Lab 4,Thursday,11:00:00,11:50:00
+2,B,Database Systems,Sir Bilal Khan,Room I,Monday,10:10:00,11:00:00
+3,A,Database Systems Lab,Sir Zohaib Ahmed,Room C,Thursday,02:20:00,03:10:00
+3,A,Data Structures & Algorithms,Ma'am Komal Tariq,Room E,Monday,10:10:00,11:00:00
+3,A,Data Structures Lab,Ma'am Komal Tariq,Lab 6,Wednesday,03:10:00,04:00:00
+3,A,Computer Organization,Dr Junaid Alam,Room Q,Wednesday,08:30:00,09:20:00
+3,A,Probability & Statistics,Sir Fahad Malik,Room R,Wednesday,02:20:00,03:10:00
+3,A,Software Engineering,Dr Kashif Noor,Room I,Monday,08:30:00,09:20:00
+3,A,Software Engineering Lab,Dr Umar Farooq,Room B,Thursday,11:00:00,11:50:00
+3,A,Communication Skills,Sir Usman Ghani,Lab 2,Monday,03:10:00,04:00:00
+3,B,Database Systems Lab,Sir Saad Ahmed,Room G,Wednesday,10:10:00,11:00:00
+3,B,Data Structures & Algorithms,Ma'am Nimra Ali,Room M,Wednesday,11:00:00,11:50:00
+3,B,Data Structures Lab,Ma'am Nimra Ali,Room K,Wednesday,10:10:00,11:00:00
+3,B,Computer Organization,Dr Junaid Alam,Room P,Tuesday,10:10:00,11:00:00
+3,B,Probability & Statistics,Sir Asad Malik,Room A,Monday,03:10:00,04:00:00
+3,B,Software Engineering,Dr Umar Farooq,Room J,Wednesday,02:20:00,03:10:00
+3,B,Software Engineering Lab,Dr Kashif Noor,Room N,Thursday,03:10:00,04:00:00
+3,B,Communication Skills,Ma'am Rabia Tariq,Room S,Monday,01:30:00,02:20:00
+4,A,Operating Systems,Dr Imran Noor,Lab 7,Tuesday,11:50:00,12:40:00
+4,A,Operating Systems Lab,Dr Faizan Ahmed,Room Q,Thursday,09:20:00,10:10:00
+4,A,Computer Networks,Sir Talha Noor,Room L,Tuesday,11:50:00,12:40:00
+4,A,Computer Networks Lab,Sir Jawad Khan,Room D,Tuesday,08:30:00,09:20:00
+4,A,Theory of Automata,Sir Kamran Ali,Lab 1,Thursday,11:00:00,11:50:00
+4,A,Linear Algebra,Sir Hammad Tariq,Lab 1,Wednesday,11:00:00,11:50:00
+4,A,Human Computer Interaction,Dr Farrukh Noor,Room B,Wednesday,03:10:00,04:00:00
+4,A,HCI Lab,Dr Farrukh Noor,Room W,Wednesday,11:00:00,11:50:00
+4,B,Operating Systems,Dr Imran Noor,Room K,Wednesday,11:50:00,12:40:00
+4,B,Operating Systems Lab,Dr Imran Noor,Room N,Tuesday,01:30:00,02:20:00
+4,B,Computer Networks,Sir Hamza Noor,Room C,Tuesday,08:30:00,09:20:00
+4,B,Computer Networks Lab,Sir Talha Noor,Room R,Thursday,08:30:00,09:20:00
+4,B,Theory of Automata,Sir Kamran Ali,Room G,Tuesday,03:10:00,04:00:00
+4,B,Linear Algebra,Sir Hammad Tariq,Room N,Tuesday,11:50:00,12:40:00
+4,B,Human Computer Interaction,Sir Kamran Ali,Room F,Wednesday,11:00:00,11:50:00
+4,B,HCI Lab,Sir Kamran Ali,Lab 5,Thursday,01:30:00,02:20:00
+5,A,Artificial Intelligence,Ma'am Ayesha Noor,Room C,Thursday,10:10:00,11:00:00
+5,A,Artificial Intelligence Lab,Ma'am Sana Tariq,Room V,Thursday,09:20:00,10:10:00
+5,A,Web Engineering,Dr Saima Khan,Room C,Monday,02:20:00,03:10:00
+5,A,Web Engineering Lab,Dr Saima Khan,Room L,Monday,09:20:00,10:10:00
+5,A,Information Security,Sir Shahmeer Ali,Room S,Tuesday,02:20:00,03:10:00
+5,A,Mobile Application Development,Dr Mariam Noor,Room G,Monday,10:10:00,11:00:00
+5,A,Mobile App Development Lab,Dr Mariam Noor,Room B,Tuesday,10:10:00,11:00:00
+5,A,Entrepreneurship,Dr Tariq Hassan,Room A,Wednesday,01:30:00,02:20:00
+5,B,Artificial Intelligence,Ma'am Sana Tariq,Room C,Wednesday,11:50:00,12:40:00
+5,B,Artificial Intelligence Lab,Ma'am Zainab Ali,Room S,Tuesday,03:10:00,04:00:00
+5,B,Web Engineering,Dr Saima Khan,Room N,Monday,02:20:00,03:10:00
+5,B,Web Engineering Lab,Dr Saima Khan,Room H,Thursday,11:00:00,11:50:00
+5,B,Information Security,Sir Adeel Raza,AI Lab,Monday,03:10:00,04:00:00
+5,B,Mobile Application Development,Sir Zubair Ahmed,Room L,Tuesday,10:10:00,11:00:00
+5,B,Mobile App Development Lab,Sir Zubair Ahmed,Room A,Tuesday,09:20:00,10:10:00
+5,B,Entrepreneurship,Dr Tariq Hassan,Room W,Monday,08:30:00,09:20:00
+6,A,Data Mining,Ma'am Zainab Ali,Lab 2,Monday,10:10:00,11:00:00
+6,A,Data Mining Lab,Ma'am Ayesha Noor,Room N,Monday,08:30:00,09:20:00
+6,A,Compiler Construction,Ma'am Nimra Ali,Room M,Monday,08:30:00,09:20:00
+6,A,Compiler Construction Lab,Dr Ahmed Ali,Room H,Thursday,02:20:00,03:10:00
+6,A,Parallel & Distributed Computing,Sir Kamran Ali,Room W,Monday,02:20:00,03:10:00
+6,A,Cloud Computing,Dr Soman Ullah,Room H,Monday,11:00:00,11:50:00
+6,A,Cloud Computing Lab,Dr Soman Ullah,Room P,Thursday,08:30:00,09:20:00
+6,A,Professional Practices,Dr Tariq Hassan,Room K,Tuesday,08:30:00,09:20:00
+6,B,Data Mining,Ma'am Eman Tariq,Room T,Tuesday,11:00:00,11:50:00
+6,B,Data Mining Lab,Ma'am Sana Tariq,Lab 4,Tuesday,08:30:00,09:20:00
+6,B,Compiler Construction,Ma'am Nimra Ali,Lab 6,Monday,02:20:00,03:10:00
+6,B,Compiler Construction Lab,Ma'am Hira Khan,Room W,Wednesday,09:20:00,10:10:00
+6,B,Parallel & Distributed Computing,Sir Kamran Ali,Room C,Monday,08:30:00,09:20:00
+6,B,Cloud Computing,Dr Soman Ullah,Room O,Tuesday,10:10:00,11:00:00
+6,B,Cloud Computing Lab,Sir Hammad Afzal,Room R,Thursday,01:30:00,02:20:00
+6,B,Professional Practices,Dr Tariq Hassan,Room M,Wednesday,10:10:00,11:00:00
+7,A,Machine Learning,Ma'am Ayesha Noor,Room G,Wednesday,01:30:00,02:20:00
+7,A,Machine Learning Lab,Ma'am Sana Tariq,Room W,Thursday,02:20:00,03:10:00
+7,A,Deep Learning,Ma'am Zainab Ali,Room C,Tuesday,09:20:00,10:10:00
+7,A,Deep Learning Lab,Ma'am Sana Tariq,Room H,Monday,02:20:00,03:10:00
+7,A,Blockchain Technology,Sir Shahmeer Ali,Lab 1,Thursday,11:50:00,12:40:00
+7,A,Blockchain Lab,Sir Waqas Ahmed,Lab 2,Tuesday,11:50:00,12:40:00
+7,A,Big Data Analytics,Sir Saad Ahmed,Lab 3,Thursday,03:10:00,04:00:00
+7,A,Big Data Lab,Sir Zohaib Ahmed,AI Lab,Wednesday,01:30:00,02:20:00
+7,B,Machine Learning,Ma'am Ayesha Noor,Room A,Monday,10:10:00,11:00:00
+7,B,Machine Learning Lab,Ma'am Ayesha Noor,Lab 1,Wednesday,03:10:00,04:00:00
+7,B,Deep Learning,Ma'am Eman Tariq,Room D,Wednesday,01:30:00,02:20:00
+7,B,Deep Learning Lab,Ma'am Ayesha Noor,Lab 3,Thursday,01:30:00,02:20:00
+7,B,Blockchain Technology,Sir Waqas Ahmed,Room R,Monday,03:10:00,04:00:00
+7,B,Blockchain Lab,Sir Adeel Raza,Room A,Tuesday,02:20:00,03:10:00
+7,B,Big Data Analytics,Sir Saad Ahmed,Room L,Wednesday,08:30:00,09:20:00
+7,B,Big Data Lab,Sir Saad Ahmed,AI Lab,Wednesday,10:10:00,11:00:00
+8,A,Final Year Project-I,Dr Salman Khan,Room A,Tuesday,01:30:00,02:20:00
+8,A,Final Year Project-I Lab,Dr Kashif Noor,Room C,Wednesday,10:10:00,11:00:00
+8,A,Internet of Things,Sir Bilal Raza,Lab 2,Wednesday,11:50:00,12:40:00
+8,A,IoT Lab,Dr Junaid Alam,Room P,Thursday,03:10:00,04:00:00
+8,A,DevOps,Dr Salman Khan,Lab 6,Wednesday,08:30:00,09:20:00
+8,A,DevOps Lab,Dr Umar Farooq,Room K,Monday,03:10:00,04:00:00
+8,A,Ethics in Computing,Ma'am Rabia Tariq,Room L,Wednesday,11:00:00,11:50:00
+8,A,Research Methodology,Dr Noman Ali,Room K,Monday,09:20:00,10:10:00
+8,B,Final Year Project-I,Dr Umar Farooq,Room R,Tuesday,10:10:00,11:00:00
+8,B,Final Year Project-I Lab,Dr Kashif Noor,Room H,Wednesday,01:30:00,02:20:00
+8,B,Internet of Things,Dr Junaid Alam,AI Lab,Thursday,10:10:00,11:00:00
+8,B,IoT Lab,Sir Bilal Raza,Lab 6,Thursday,11:50:00,12:40:00
+8,B,DevOps,Dr Salman Khan,Room H,Wednesday,10:10:00,11:00:00
+8,B,DevOps Lab,Dr Salman Khan,Lab 5,Tuesday,09:20:00,10:10:00
+8,B,Ethics in Computing,Sir Usman Ghani,Lab 2,Tuesday,02:20:00,03:10:00
+8,B,Research Methodology,Dr Noman Ali,Room D,Monday,03:10:00,04:00:00

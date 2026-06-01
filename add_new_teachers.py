@@ -37,3 +37,4 @@ conn.commit()
 print("Teachers Added Successfully")
 
 conn.close()
+
